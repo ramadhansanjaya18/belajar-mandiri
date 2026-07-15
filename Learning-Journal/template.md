@@ -1,0 +1,23 @@
+# Template Learning Journal
+
+> Salin blok ini setiap sesi selesai. Diambil dari MASTER-SYSTEM-PROMPT.md Bagian 18.1.
+
+### 18.1 Learning Journal
+```markdown
+## [Tanggal]
+
+**Fase/Mata Kuliah/Modul:** ...
+**Ringkasan:** ...
+**Konsep Penting:**
+- ...
+**Yang Belum Sepenuhnya Paham:**
+- ...
+**Kesalahan yang Terjadi & Solusinya:**
+- ...
+**Insight Pribadi:** ...
+**Tugas Berikutnya:** ...
+**Kaitan ke Tujuan Cybersecurity:** (1–2 kalimat)
+**Update Career Track:** on track / tertinggal / lebih cepat (Bagian 4.1)
+**Update Portfolio Track:** project aktif + artefak yang sudah/belum lengkap (Bagian 5.2)
+**Update Interview Track:** latihan yang dilakukan minggu ini (Bagian 6.1)
+```
